@@ -1,0 +1,16 @@
+slice,id,true_label,pred_label,code,old_comment,prompt
+Summary,apache_calcite-677-FirstSentence-0,0,1,"  public static List<RelDataType> getFieldTypeList(final RelDataType type) {
+    return Lists.transform(type.getFieldList(), GET_TYPE);
+  }
+",Returns a list of the types of the fields in a given struct type.,"Code:
+  public static List<RelDataType> getFieldTypeList(final RelDataType type) {
+    return Lists.transform(type.getFieldList(), GET_TYPE);
+  }
+
+
+Comment:
+Returns a list of the types of the fields in a given struct type.
+
+Question: Is the comment consistent with the code?
+Remember: output ONLY '0' for consistent or '1' for inconsistent.
+"
